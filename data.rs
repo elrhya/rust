@@ -20,5 +20,5 @@ fn main(){
 
   // char types
   let letter: char = 'a';
-  println!("First letter alphabet is: {}", letter)
+  println!("First letter alphabet is: {}", letter) 
 }
